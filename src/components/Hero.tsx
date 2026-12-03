@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { useTheme } from '../context/useTheme';
 import { PROFILE } from '../data/portfolioData';
+import { CuteRobo } from './CuteRobo';
 
 export function Hero() {
   const { theme, toggleTheme } = useTheme();
@@ -61,10 +62,11 @@ export function Hero() {
             <a
               href={PROFILE.resumeUrl}
               download={PROFILE.resumeFileName}
-              className="btn btn-primary"
+              className="btn btn-primary btn-resume-robo"
             >
-              <Download size={16} />
+              <CuteRobo size={22} />
               <span>Download Resume</span>
+              <Download size={15} />
             </a>
             <a
               href={PROFILE.coverLetterUrl}

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Command, Download, Menu, Moon, Sun, X } from 'lucide-react';
 import { useTheme } from '../context/useTheme';
 import { PROFILE } from '../data/portfolioData';
+import { CuteRobo } from './CuteRobo';
 
 interface NavbarProps {
   onOpenPalette: () => void;
@@ -113,11 +114,12 @@ export function Navbar({ onOpenPalette }: NavbarProps) {
           <a
             href={PROFILE.resumeUrl}
             download={PROFILE.resumeFileName}
-            className="resume-nav-btn"
+            className="resume-nav-btn btn-resume-robo"
             title="Download Resume (PDF)"
           >
-            <Download size={14} />
+            <CuteRobo size={19} />
             <span className="resume-nav-text">Resume</span>
+            <Download size={13} />
           </a>
 
           <button

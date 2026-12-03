@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { CuteRobo } from './CuteRobo';
 
 interface FormState {
   name: string;
@@ -171,11 +172,12 @@ export function Contact() {
               <a
                 href={PROFILE.resumeUrl}
                 download={PROFILE.resumeFileName}
-                className="btn btn-primary"
+                className="btn btn-primary btn-resume-robo"
                 style={{ flex: 1 }}
               >
-                <Download size={16} />
+                <CuteRobo size={20} />
                 <span>Download Resume (PDF)</span>
+                <Download size={15} />
               </a>
               <a
                 href={PROFILE.resumeUrl}
