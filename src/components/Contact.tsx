@@ -35,7 +35,7 @@ const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${PROFILE.email}`;
 export function Contact() {
   const { ref, isVisible } = useScrollReveal();
   const [form, setForm] = useState<FormState>(INITIAL_FORM);
-  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'info' | 'error'>('idle');
   const [feedback, setFeedback] = useState('');
   const [copied, setCopied] = useState(false);
 
@@ -90,7 +90,15 @@ export function Contact() {
       } | null;
 
       if (!response.ok || data?.success === 'false' || data?.success === false) {
-        throw new Error(data?.message || 'Unable to send automatically right now.');
+        const msg = data?.message || 'Unable to send automatically right now.';
+        if (msg.toLowerCase().includes('activation')) {
+          setStatus('info');
+          setFeedback(
+            `One-time form activation email was sent to ${PROFILE.email}. Click "Activate Form" in your Gmail once (for this site URL), or click "Open Email App" to send immediately.`
+          );
+          return;
+        }
+        throw new Error(msg);
       }
 
       setStatus('sent');
@@ -298,6 +306,12 @@ export function Contact() {
             </div>
 
             {status === 'sent' && <p className="form-success-note">{feedback}</p>}
+            {status === 'info' && (
+              <p className="form-info-note">
+                <AlertCircle size={15} />
+                <span>{feedback}</span>
+              </p>
+            )}
             {status === 'error' && (
               <p className="form-error-note">
                 <AlertCircle size={15} />

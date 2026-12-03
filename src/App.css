@@ -33,9 +33,12 @@
   gap: 10px;
   font-weight: 700;
   letter-spacing: -0.02em;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .brand-mark {
+  flex-shrink: 0;
   display: inline-grid;
   place-items: center;
   width: 34px;
@@ -50,7 +53,8 @@
 }
 
 .brand-text {
-  font-size: 0.98rem;
+  font-size: 0.96rem;
+  white-space: nowrap;
 }
 
 .nav-links {
@@ -90,6 +94,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .cmd-trigger {
@@ -1137,6 +1142,15 @@
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
+.form-field input:-webkit-autofill,
+.form-field input:-webkit-autofill:hover,
+.form-field input:-webkit-autofill:focus,
+.form-field textarea:-webkit-autofill {
+  -webkit-text-fill-color: var(--text-primary);
+  -webkit-box-shadow: 0 0 0 1000px var(--bg-secondary) inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
 .form-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1609,6 +1623,26 @@
   color: #ef4444;
 }
 
+.form-info-note {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.83rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.form-info-note svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
 .skills-tab-count {
   font-family: var(--font-mono);
   font-size: 0.7rem;
@@ -1780,7 +1814,7 @@
 }
 
 /* Responsive */
-@media (max-width: 1080px) {
+@media (max-width: 1160px) {
   .nav-links,
   .cmd-label,
   .cmd-kbd {
