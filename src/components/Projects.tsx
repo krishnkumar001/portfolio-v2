@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, FolderGit2, Search, Smartphone } from 'lucide-react';
+import { ArrowUpRight, Search, Smartphone } from 'lucide-react';
 import { PROJECTS } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import type { ProjectCategory, ProjectItem } from '../types/portfolio';
 import { ProjectModal } from './ProjectModal';
+import { SectionAnim } from './SectionAnim';
 
 const CATEGORIES: ProjectCategory[] = ['All', 'Mobile App', 'Full-Stack', 'Enterprise'];
 
@@ -29,7 +30,7 @@ export function Projects() {
       <div ref={ref} className={`container reveal ${isVisible ? 'is-visible' : ''}`}>
         <div className="section-header">
           <span className="section-eyebrow">
-            <FolderGit2 size={13} />
+            <SectionAnim kind="projects" />
             Selected Work
           </span>
           <h2 className="section-title">Shipped Apps &amp; Case Studies</h2>

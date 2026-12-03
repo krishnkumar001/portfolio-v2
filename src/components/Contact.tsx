@@ -14,6 +14,7 @@ import {
 import { PROFILE } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import { CuteRobo } from './CuteRobo';
+import { SectionAnim } from './SectionAnim';
 
 interface FormState {
   name: string;
@@ -109,7 +110,7 @@ export function Contact() {
       <div ref={ref} className={`container reveal ${isVisible ? 'is-visible' : ''}`}>
         <div className="section-header">
           <span className="section-eyebrow">
-            <Mail size={13} />
+            <SectionAnim kind="contact" />
             Get In Touch
           </span>
           <h2 className="section-title">Let&apos;s build your next mobile or web product.</h2>

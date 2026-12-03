@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { Award, Code2, Cpu, GitBranch, Globe, Layers, Sparkles } from 'lucide-react';
+import { Award, Code2, Cpu, GitBranch, Globe, Sparkles } from 'lucide-react';
 import { CERTIFICATIONS, PROFILE, SKILL_GROUPS, STATS } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { SectionAnim } from './SectionAnim';
 
 export function About() {
   const { ref, isVisible } = useScrollReveal();
@@ -13,7 +14,7 @@ export function About() {
       <div ref={ref} className={`container reveal ${isVisible ? 'is-visible' : ''}`}>
         <div className="section-header">
           <span className="section-eyebrow">
-            <Layers size={13} />
+            <SectionAnim kind="about" />
             About &amp; Capabilities
           </span>
           <h2 className="section-title">Production mobile engineering across Android &amp; iOS.</h2>

@@ -1955,13 +1955,214 @@
   }
 }
 
+/* Section-themed Micro Animations */
+.sec-anim {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.anim-layer-mid {
+  animation: layerFloat 2.4s ease-in-out infinite;
+}
+
+.anim-spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sparkTwinkle 1.8s ease-in-out infinite;
+}
+
+.anim-phone {
+  transform-origin: center;
+  animation: phoneTilt 2.8s ease-in-out infinite;
+}
+
+.anim-ping-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pingBounce 1.8s ease-in-out infinite;
+}
+
+.anim-briefcase {
+  transform-origin: center bottom;
+  animation: briefcaseBob 2.2s ease-in-out infinite;
+}
+
+.anim-grad-cap {
+  transform-origin: center;
+  animation: gradCapToss 2.6s ease-in-out infinite;
+}
+
+.anim-tassel {
+  transform-origin: 20.5px 9.8px;
+  animation: tasselSwing 2.6s ease-in-out infinite;
+}
+
+.anim-star {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sparkTwinkle 1.6s ease-in-out infinite;
+}
+
+.anim-doc {
+  animation: docFloat 2.4s ease-in-out infinite;
+}
+
+.anim-line-2 {
+  animation: linePulse 2.4s ease-in-out infinite 0.3s;
+}
+
+.anim-line-3 {
+  animation: linePulse 2.4s ease-in-out infinite 0.6s;
+}
+
+.anim-plane {
+  animation: planeGlide 2.3s ease-in-out infinite;
+}
+
+.timeline-item:hover .timeline-marker {
+  transform: scale(1.12);
+  box-shadow: 0 0 0 5px var(--accent-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.education-card:hover .education-level-pill svg {
+  animation: gradCapToss 0.9s ease-in-out infinite;
+}
+
+@keyframes layerFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-1.8px);
+  }
+}
+
+@keyframes sparkTwinkle {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.55);
+    opacity: 0.45;
+  }
+}
+
+@keyframes phoneTilt {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(-5deg);
+  }
+  65% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes pingBounce {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 0.55;
+  }
+}
+
+@keyframes briefcaseBob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  45% {
+    transform: translateY(-2.4px) rotate(-4deg);
+  }
+  75% {
+    transform: translateY(0.5px) rotate(3deg);
+  }
+}
+
+@keyframes gradCapToss {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  45% {
+    transform: translateY(-2.8px) rotate(-6deg);
+  }
+  75% {
+    transform: translateY(0) rotate(4deg);
+  }
+}
+
+@keyframes tasselSwing {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(14deg);
+  }
+}
+
+@keyframes docFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes linePulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+@keyframes planeGlide {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(2.2px, -2.2px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .cute-robo-svg,
   .cute-robo-shadow,
   .cute-robo-eye,
   .cute-robo-antenna,
   .cute-robo-arm-l,
-  .cute-robo-arm-r {
+  .cute-robo-arm-r,
+  .anim-layer-mid,
+  .anim-spark,
+  .anim-phone,
+  .anim-ping-dot,
+  .anim-briefcase,
+  .anim-grad-cap,
+  .anim-tassel,
+  .anim-star,
+  .anim-doc,
+  .anim-line-2,
+  .anim-line-3,
+  .anim-plane {
     animation: none;
   }
 }

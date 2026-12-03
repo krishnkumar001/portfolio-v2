@@ -1,6 +1,7 @@
 import { Briefcase, MapPin } from 'lucide-react';
 import { EXPERIENCES } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { SectionAnim } from './SectionAnim';
 
 export function Experience() {
   const { ref, isVisible } = useScrollReveal();
@@ -10,7 +11,7 @@ export function Experience() {
       <div ref={ref} className={`container reveal ${isVisible ? 'is-visible' : ''}`}>
         <div className="section-header">
           <span className="section-eyebrow">
-            <Briefcase size={13} />
+            <SectionAnim kind="experience" />
             Work Experience
           </span>
           <h2 className="section-title">Professional Career Journey</h2>

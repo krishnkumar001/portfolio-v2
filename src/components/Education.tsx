@@ -1,6 +1,7 @@
-import { Award, BookOpen, GraduationCap, MapPin } from 'lucide-react';
+import { Award, BookOpen, MapPin } from 'lucide-react';
 import { EDUCATION } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { SectionAnim } from './SectionAnim';
 
 export function Education() {
   const { ref, isVisible } = useScrollReveal();
@@ -10,7 +11,7 @@ export function Education() {
       <div ref={ref} className={`container reveal ${isVisible ? 'is-visible' : ''}`}>
         <div className="section-header">
           <span className="section-eyebrow">
-            <GraduationCap size={13} />
+            <SectionAnim kind="education" />
             Academic Background
           </span>
           <h2 className="section-title">Education & Schooling</h2>

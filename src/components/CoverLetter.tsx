@@ -1,6 +1,7 @@
-import { CheckCircle2, Download, Eye, FileText, Mail, Phone } from 'lucide-react';
+import { CheckCircle2, Download, Eye, Mail, Phone } from 'lucide-react';
 import { COVER_LETTER, PROFILE } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { SectionAnim } from './SectionAnim';
 
 export function CoverLetter() {
   const { ref, isVisible } = useScrollReveal();
@@ -11,7 +12,7 @@ export function CoverLetter() {
         <div className="section-header-row">
           <div className="section-header" style={{ marginBottom: 0 }}>
             <span className="section-eyebrow">
-              <FileText size={13} />
+              <SectionAnim kind="cover-letter" />
               Cover Letter
             </span>
             <h2 className="section-title">Application &amp; Key Highlights</h2>
