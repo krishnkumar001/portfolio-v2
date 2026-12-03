@@ -5,6 +5,7 @@ import {
   Copy,
   Download,
   ExternalLink,
+  GitBranch,
   Mail,
   MapPin,
   Phone,
@@ -100,7 +101,9 @@ export function Hero() {
                   rel={social.href.startsWith('http') ? 'noreferrer' : undefined}
                   className="social-pill"
                 >
-                  {social.label === 'Email' ? (
+                  {social.label === 'GitHub' ? (
+                    <GitBranch size={14} />
+                  ) : social.label === 'Email' ? (
                     <Mail size={14} />
                   ) : social.label === 'Phone' ? (
                     <Phone size={14} />

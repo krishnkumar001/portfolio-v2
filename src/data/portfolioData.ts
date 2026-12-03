@@ -32,6 +32,11 @@ export const PROFILE: ProfileData = {
   coverLetterFileName: 'Krishna-Kumar-S-Cover-Letter.pdf',
   socials: [
     {
+      label: 'GitHub',
+      href: 'https://github.com/krishnkumar001',
+      handle: 'github.com/krishnkumar001',
+    },
+    {
       label: 'LinkedIn',
       href: 'https://www.linkedin.com/in/krishnakumar4959',
       handle: 'in/krishnakumar4959',
