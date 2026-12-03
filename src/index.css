@@ -82,6 +82,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 84px;
   font-family: var(--font-sans);
   background-color: var(--bg-primary);
   color: var(--text-primary);
@@ -95,7 +96,7 @@ body {
   transition: var(--transition-theme);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {
@@ -295,10 +296,14 @@ textarea {
 
 @media (max-width: 768px) {
   .section {
-    padding: 68px 0;
+    padding: 56px 0;
+  }
+
+  .section-header {
+    margin-bottom: 30px;
   }
 
   .container {
-    padding: 0 18px;
+    padding: 0 16px;
   }
 }

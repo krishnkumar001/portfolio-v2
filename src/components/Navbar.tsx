@@ -168,6 +168,15 @@ export function Navbar({ onOpenPalette }: NavbarProps) {
             <Download size={15} />
             <span>Download Resume (PDF)</span>
           </a>
+          <a
+            href={PROFILE.coverLetterUrl}
+            download={PROFILE.coverLetterFileName}
+            className="mobile-nav-link mobile-resume-link"
+            onClick={() => setMobileOpen(false)}
+          >
+            <Download size={15} />
+            <span>Download Cover Letter (PDF)</span>
+          </a>
         </div>
       )}
     </header>
