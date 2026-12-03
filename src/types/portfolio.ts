@@ -21,6 +21,8 @@ export interface ProfileData {
   availability: string;
   resumeUrl: string;
   resumeFileName: string;
+  coverLetterUrl: string;
+  coverLetterFileName: string;
   socials: SocialLink[];
   languages: string[];
 }
@@ -83,4 +85,15 @@ export interface EducationItem {
   period?: string;
   score: string;
   highlights: string[];
+}
+
+export interface CoverLetterData {
+  badge: string;
+  greeting: string;
+  introParagraphs: string[];
+  highlights: string[];
+  closingParagraphs: string[];
+  signOff: string;
+  signatureName: string;
+  signatureRole: string;
 }

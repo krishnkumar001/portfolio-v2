@@ -66,6 +66,14 @@ export function Hero() {
               <Download size={16} />
               <span>Download Resume</span>
             </a>
+            <a
+              href={PROFILE.coverLetterUrl}
+              download={PROFILE.coverLetterFileName}
+              className="btn btn-secondary"
+            >
+              <Download size={16} />
+              <span>Cover Letter</span>
+            </a>
             <a href="#projects" className="btn btn-secondary">
               <span>View Projects</span>
               <ArrowRight size={16} />

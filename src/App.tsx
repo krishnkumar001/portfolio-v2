@@ -3,6 +3,7 @@ import './App.css';
 import { About } from './components/About';
 import { CommandPalette } from './components/CommandPalette';
 import { Contact } from './components/Contact';
+import { CoverLetter } from './components/CoverLetter';
 import { Education } from './components/Education';
 import { Experience } from './components/Experience';
 import { Footer } from './components/Footer';
@@ -39,6 +40,7 @@ function PortfolioShell() {
         <Projects />
         <Experience />
         <Education />
+        <CoverLetter />
         <Contact />
       </main>
 

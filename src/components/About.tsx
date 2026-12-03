@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Award, Code2, Cpu, Globe, Layers } from 'lucide-react';
+import { Award, Code2, Cpu, GitBranch, Globe, Layers, Sparkles } from 'lucide-react';
 import { CERTIFICATIONS, PROFILE, SKILL_GROUPS, STATS } from '../data/portfolioData';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 
@@ -14,9 +14,9 @@ export function About() {
         <div className="section-header">
           <span className="section-eyebrow">
             <Layers size={13} />
-            About & Capabilities
+            About &amp; Capabilities
           </span>
-          <h2 className="section-title">Production mobile engineering across Android & iOS.</h2>
+          <h2 className="section-title">Production mobile engineering across Android &amp; iOS.</h2>
           <p className="section-subtitle">{PROFILE.bio}</p>
         </div>
 
@@ -43,8 +43,10 @@ export function About() {
               >
                 {idx === 0 && <Code2 size={16} />}
                 {idx === 1 && <Cpu size={16} />}
-                {idx === 2 && <Layers size={16} />}
+                {idx === 2 && <GitBranch size={16} />}
+                {idx === 3 && <Sparkles size={16} />}
                 <span>{group.category}</span>
+                <span className="skills-tab-count">{group.items.length}</span>
               </button>
             ))}
           </div>
@@ -53,7 +55,7 @@ export function About() {
             <p className="skills-description">{currentGroup.description}</p>
             <div className="skills-grid">
               {currentGroup.items.map((skill) => (
-                <div key={skill.name} className="skill-card">
+                <div key={`${currentGroup.category}-${skill.name}`} className="skill-card">
                   <span className="skill-name">{skill.name}</span>
                   <span className="skill-level">{skill.level}</span>
                 </div>

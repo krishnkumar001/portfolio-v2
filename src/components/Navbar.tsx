@@ -13,6 +13,7 @@ const NAV_ITEMS = [
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
   { id: 'education', label: 'Education' },
+  { id: 'cover-letter', label: 'Cover Letter' },
   { id: 'contact', label: 'Contact' },
 ];
 

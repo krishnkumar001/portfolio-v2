@@ -1,5 +1,6 @@
 import type {
   CertificationItem,
+  CoverLetterData,
   EducationItem,
   ExperienceItem,
   ProfileData,
@@ -14,19 +15,21 @@ export const PROFILE: ProfileData = {
   role: 'React Native Developer',
   roles: [
     'React Native Developer',
-    'iOS & Android Mobile Engineer',
+    'Immediate Joiner · iOS & Android',
     'TypeScript & React.js Builder',
     'Node.js & Python Backend Exposure',
   ],
   tagline:
     'Building and shipping production Android & iOS applications with custom map SDKs, real-time messaging, and clean cross-platform architecture.',
-  bio: 'React Native Developer with 2 years 6 months of professional experience (May 2024 – Nov 2026), plus a 5-month front-end internship, building and shipping production Android and iOS apps, with backend exposure in Node.js, MongoDB, PostgreSQL and Python. Delivered Namma Ooru Taxi (10K+ users), Hospitality Pulse and Parent Application on Google Play and the Apple App Store, with hands-on work in custom map SDK integration, iOS in-app purchases and Git/GitHub release workflows. Uses AI tools (Claude agents, Google Antigravity agent, ChatGPT) for faster development, debugging and documentation.',
+  bio: 'React Native Developer with 2 years 6 months of professional experience (May 2024 – Nov 2026), plus a 5-month front-end internship, building and shipping production Android and iOS apps, with backend exposure in Node.js, MongoDB, PostgreSQL and Python. Delivered Namma Ooru Taxi (10K+ users), Hospitality Pulse and Parent Application (myGooRoo) on Google Play and the Apple App Store, with hands-on work in custom map SDK integration, iOS in-app purchases, Git/GitHub release workflows, and CI/CD pipelines. Uses AI tools (Claude agents, Google Antigravity agent, ChatGPT) for faster development, debugging and documentation.',
   location: 'Tamil Nadu, India',
   email: 'krishnakumar4959@gmail.com',
   phone: '+91 6382124766',
-  availability: 'Open to React Native & Full-Stack Mobile roles',
+  availability: 'React Native Developer · Immediate Joiner',
   resumeUrl: `${import.meta.env.BASE_URL}Krishna-Kumar-S-Resume.pdf`,
   resumeFileName: 'Krishna-Kumar-S-Resume.pdf',
+  coverLetterUrl: `${import.meta.env.BASE_URL}Krishna-Kumar-S-Cover-Letter.pdf`,
+  coverLetterFileName: 'Krishna-Kumar-S-Cover-Letter.pdf',
   socials: [
     {
       label: 'LinkedIn',
@@ -44,7 +47,11 @@ export const PROFILE: ProfileData = {
       handle: '+91 6382124766',
     },
   ],
-  languages: ['Tamil (Native)', 'English (Professional Working Proficiency)'],
+  languages: [
+    'Tamil (Native)',
+    'English (Professional Working Proficiency)',
+    'Malayalam (Speaking — Intermediate)',
+  ],
 };
 
 export const STATS: StatItem[] = [
@@ -61,13 +68,52 @@ export const STATS: StatItem[] = [
   {
     label: 'Push Reach',
     value: '20,000',
-    detail: 'Real-time Firebase alerts in Parent Application',
+    detail: 'Real-time Firebase alerts in Parent App (myGooRoo)',
   },
   {
-    label: 'Apps Shipped',
-    value: '6+',
-    detail: 'Ride-hailing, hospitality, education, logistics & HR',
+    label: 'Availability',
+    value: 'Immediate',
+    detail: 'Ready to join & ship production Android / iOS releases',
   },
+];
+
+const CORE_MOBILE_SKILLS = [
+  { name: 'React Native & CLI', level: 'Expert' },
+  { name: 'TypeScript', level: 'Expert' },
+  { name: 'JavaScript (ES6+)', level: 'Expert' },
+  { name: 'React.js', level: 'Expert' },
+  { name: 'Redux & Redux Toolkit', level: 'Expert' },
+  { name: 'Context API & React Navigation', level: 'Expert' },
+  { name: 'Native Modules (RN New Arch)', level: 'Advanced' },
+  { name: 'Android (Java / Kotlin)', level: 'Advanced' },
+  { name: 'iOS (Swift)', level: 'Advanced' },
+  { name: 'iOS In-App Purchases & Meta Ads', level: 'Advanced' },
+];
+
+const BACKEND_MAPS_SKILLS = [
+  { name: 'REST APIs (Axios / Fetch)', level: 'Expert' },
+  { name: 'Node.js', level: 'Advanced' },
+  { name: 'MongoDB & PostgreSQL', level: 'Advanced' },
+  { name: 'Python', level: 'Intermediate' },
+  { name: 'PHP & MySQL', level: 'Intermediate' },
+  { name: 'Socket.IO & WebSockets', level: 'Advanced' },
+  { name: 'Firebase (FCM) & Push Alerts', level: 'Expert' },
+  { name: 'Custom Map SDK (iOS & Android)', level: 'Advanced' },
+  { name: 'Geolocation, GPS & Camera', level: 'Expert' },
+  { name: 'Permissions & Deep Linking', level: 'Expert' },
+];
+
+const RELEASE_GIT_CICD_SKILLS = [
+  { name: 'Git & GitHub (Branching & Tags)', level: 'Expert' },
+  { name: 'CI/CD Pipelines (GitHub Actions)', level: 'Advanced' },
+  { name: 'Google Play Console', level: 'Expert' },
+  { name: 'App Store Connect & TestFlight', level: 'Expert' },
+  { name: 'Signed APK / IPA Releases', level: 'Expert' },
+  { name: 'Xcode, Android Studio & Gradle', level: 'Advanced' },
+  { name: 'CocoaPods & ESLint', level: 'Advanced' },
+  { name: 'Postman, Jira, VS Code & Flipper', level: 'Advanced' },
+  { name: 'Claude Agents & Google Antigravity', level: 'Expert' },
+  { name: 'ChatGPT AI-Assisted Workflows', level: 'Expert' },
 ];
 
 export const SKILL_GROUPS: SkillGroup[] = [
@@ -75,39 +121,25 @@ export const SKILL_GROUPS: SkillGroup[] = [
     category: 'Core & Mobile',
     description:
       'Cross-platform Android & iOS engineering with React Native, TypeScript, and native modules',
-    items: [
-      { name: 'React Native & CLI', level: 'Expert' },
-      { name: 'TypeScript & ES6+', level: 'Expert' },
-      { name: 'React.js / Redux Toolkit', level: 'Expert' },
-      { name: 'Android (Java/Kotlin) & iOS (Swift)', level: 'Advanced' },
-      { name: 'iOS In-App Purchases & Meta Ads', level: 'Advanced' },
-      { name: 'React Navigation & Context API', level: 'Expert' },
-    ],
+    items: CORE_MOBILE_SKILLS,
   },
   {
     category: 'Backend, APIs & Maps',
     description:
       'Real-time services, database integration, custom map SDKs, and device hardware features',
-    items: [
-      { name: 'Node.js & REST APIs (Axios/Fetch)', level: 'Advanced' },
-      { name: 'MongoDB & PostgreSQL', level: 'Advanced' },
-      { name: 'Python, PHP & MySQL', level: 'Intermediate' },
-      { name: 'Socket.IO, WebSockets & FCM', level: 'Advanced' },
-      { name: 'Custom Map SDK (iOS & Android)', level: 'Advanced' },
-      { name: 'Geolocation, GPS, Camera & Deep Linking', level: 'Expert' },
-    ],
+    items: BACKEND_MAPS_SKILLS,
   },
   {
-    category: 'Release, Tools & AI',
+    category: 'Release, Git & CI/CD',
     description:
-      'Store deployments, release branching, debugging tools, and AI-accelerated workflows',
-    items: [
-      { name: 'Google Play Console & App Store Connect', level: 'Expert' },
-      { name: 'TestFlight, Signed APK/IPA, Gradle & Xcode', level: 'Expert' },
-      { name: 'Git, GitHub Releases & Version Tags', level: 'Expert' },
-      { name: 'ESLint, Postman, Jira & Flipper', level: 'Advanced' },
-      { name: 'Claude Agents, Antigravity & ChatGPT', level: 'Expert' },
-    ],
+      'Git/GitHub release branching, CI/CD pipelines, store deployments, and AI-accelerated workflows',
+    items: RELEASE_GIT_CICD_SKILLS,
+  },
+  {
+    category: 'All Skills',
+    description:
+      'Complete technical stack spanning React Native, native iOS/Android, backend APIs, Git/GitHub, CI/CD, and AI tooling',
+    items: [...CORE_MOBILE_SKILLS, ...BACKEND_MAPS_SKILLS, ...RELEASE_GIT_CICD_SKILLS],
   },
 ];
 
@@ -157,7 +189,7 @@ export const PROJECTS: ProjectItem[] = [
     highlights: [
       'Built role-based hotel and staff workflows supporting 40 daily users across 5 hierarchy levels',
       'Integrated REST APIs and Firebase push notifications for operational alerts reaching 299 users',
-      'Upgraded React Native codebase from v0.73 to v0.77 and produced signed Android/iOS builds',
+      'Migrated React Native codebase from v0.73 to v0.77 including New Architecture adoption',
     ],
     metrics: [
       { label: 'Daily Users', value: '40' },
@@ -281,7 +313,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Developed backend services with Node.js, MongoDB, PostgreSQL and used Python for the ride match engine.',
       'Managed release branching and version tagging in Git/GitHub, and built core HR modules for Pace.',
     ],
-    tech: ['React Native', 'Swift', 'Android', 'Node.js', 'MongoDB', 'PostgreSQL', 'Python'],
+    tech: ['React Native', 'Swift', 'Android', 'Node.js', 'MongoDB', 'PostgreSQL', 'Python', 'Git / GitHub'],
   },
   {
     id: 'exp-cap-junior',
@@ -296,7 +328,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Developed Hospitality Pulse with role-based workflows for Admin, Regional/Area/General Managers, and Staff.',
       'Integrated REST APIs and Firebase Cloud Messaging for shift scheduling, housekeeping, and maintenance alerts.',
       'Produced signed Android/iOS builds, enforced code quality with ESLint, and resolved cross-platform bugs.',
-      'Upgraded a React Native codebase from v0.73 to v0.77, resolving dependency and compatibility issues.',
+      'Migrated React Native applications from v0.73 to v0.77, including New Architecture adoption.',
     ],
     tech: ['React Native', 'TypeScript', 'Firebase FCM', 'REST APIs', 'ESLint'],
   },
@@ -359,6 +391,33 @@ export const EDUCATION: EducationItem[] = [
     institution: 'Government Higher Secondary School',
     location: 'Bitherkad',
     score: '82%',
-    highlights: ['Achieved 82% aggregate in 10th board examinations at Government Higher Secondary School, Bitherkad.'],
+    highlights: [
+      'Achieved 82% aggregate in 10th board examinations at Government Higher Secondary School, Bitherkad.',
+    ],
   },
 ];
+
+export const COVER_LETTER: CoverLetterData = {
+  badge: 'React Native Developer | Immediate Joiner',
+  greeting: 'Dear Hiring Team,',
+  introParagraphs: [
+    "I'm Krishna Kumar S, a React Native Developer with 2 years and 6 months of professional experience, along with 5 months of front-end internship experience, in developing and maintaining cross-platform mobile applications for Android and iOS.",
+    'My experience extends beyond UI development, including native integrations, performance improvements, production releases, and working on real-world applications used by customers.',
+  ],
+  highlights: [
+    'Developed and maintained production mobile applications published on Google Play Store and Apple App Store.',
+    'Migrated React Native applications from v0.73 to v0.77, including New Architecture adoption.',
+    'Implemented native Android (Java/Kotlin) and iOS (Swift) functionalities.',
+    'Integrated custom Map SDKs, In-App Purchases, REST APIs, Socket.IO, Firebase, and FCM.',
+    'Managed app releases, signed builds, TestFlight distribution, and Git/GitHub workflows.',
+    'Contributed to applications such as Namma Ooru Taxi (10K+ users), Hospitality Pulse, and Pace.',
+  ],
+  closingParagraphs: [
+    'I am passionate about building scalable mobile applications, solving technical challenges, and continuously improving my development skills. I am currently available to join immediately and looking for an opportunity where I can contribute my experience and grow with a strong development team.',
+    'I have attached my resume for your review. I would appreciate the opportunity to discuss how my skills and experience align with your requirements.',
+    'Thank you for your time and consideration.',
+  ],
+  signOff: 'Best regards,',
+  signatureName: 'Krishna Kumar S',
+  signatureRole: 'React Native Developer',
+};

@@ -65,6 +65,21 @@ export function CommandPalette({ onClose }: CommandPaletteProps) {
         },
       },
       {
+        id: 'download-cover-letter',
+        label: 'Download Cover Letter (PDF)',
+        group: 'Quick Actions',
+        hint: 'PDF',
+        run: () => {
+          const link = document.createElement('a');
+          link.href = PROFILE.coverLetterUrl;
+          link.download = PROFILE.coverLetterFileName;
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          onClose();
+        },
+      },
+      {
         id: 'copy-email',
         label: `Copy Email (${PROFILE.email})`,
         group: 'Quick Actions',
@@ -79,6 +94,7 @@ export function CommandPalette({ onClose }: CommandPaletteProps) {
       { id: 'nav-projects', label: 'Go to Projects', group: 'Sections', hint: '#projects', run: () => scrollTo('projects') },
       { id: 'nav-experience', label: 'Go to Work Experience', group: 'Sections', hint: '#experience', run: () => scrollTo('experience') },
       { id: 'nav-education', label: 'Go to Education & Schooling', group: 'Sections', hint: '#education', run: () => scrollTo('education') },
+      { id: 'nav-cover-letter', label: 'Go to Cover Letter', group: 'Sections', hint: '#cover-letter', run: () => scrollTo('cover-letter') },
       { id: 'nav-contact', label: 'Go to Contact', group: 'Sections', hint: '#contact', run: () => scrollTo('contact') },
       ...PROJECTS.map((proj) => ({
         id: `proj-${proj.id}`,
@@ -128,7 +144,7 @@ export function CommandPalette({ onClose }: CommandPaletteProps) {
                 <span className="palette-item-left">
                   {item.id === 'theme-toggle' ? (
                     theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />
-                  ) : item.id === 'download-resume' ? (
+                  ) : item.id === 'download-resume' || item.id === 'download-cover-letter' ? (
                     <Download size={15} />
                   ) : item.id === 'copy-email' ? (
                     <Copy size={15} />

@@ -189,6 +189,28 @@ export function Contact() {
               </a>
             </div>
 
+            <div className="resume-download-box">
+              <a
+                href={PROFILE.coverLetterUrl}
+                download={PROFILE.coverLetterFileName}
+                className="btn btn-secondary"
+                style={{ flex: 1 }}
+              >
+                <Download size={16} />
+                <span>Download Cover Letter (PDF)</span>
+              </a>
+              <a
+                href={PROFILE.coverLetterUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-secondary"
+                title="View Cover Letter in new tab"
+              >
+                <Eye size={16} />
+                <span>Preview</span>
+              </a>
+            </div>
+
             <div className="contact-socials">
               {PROFILE.socials.map((s) => (
                 <a
