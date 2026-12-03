@@ -53,7 +53,7 @@ export function Hero() {
           </div>
 
           <h1 className="hero-title">
-            Hi, I&apos;m <span className="gradient-text">{PROFILE.name}</span> — crafting mobile
+            Hi, I&apos;m <span className="gradient-text">{PROFILE.name}</span> - crafting mobile
             apps that scale.
           </h1>
 

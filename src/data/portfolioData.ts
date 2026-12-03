@@ -55,7 +55,7 @@ export const PROFILE: ProfileData = {
   languages: [
     'Tamil (Native)',
     'English (Professional Working Proficiency)',
-    'Malayalam (Speaking — Intermediate)',
+    'Malayalam (Speaking - Intermediate)',
   ],
 };
 
@@ -185,7 +185,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'hospitality-pulse',
-    title: 'Hospitality Pulse — CAP Digisoft',
+    title: 'Hospitality Pulse - CAP Digisoft',
     category: 'Enterprise',
     summary:
       'Role-based hotel and staff management app live on Google Play and the Apple App Store.',
@@ -210,7 +210,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'parent-application',
-    title: 'Parent Application (myGooRoo) — CAP Digisoft',
+    title: 'Parent Application (myGooRoo) - CAP Digisoft',
     category: 'Mobile App',
     summary:
       'Student activity tracking app live on Google Play and the Apple App Store with Firebase alerts to 20,000 users.',
@@ -235,7 +235,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'reeler-meeting-tickets',
-    title: 'Reeler — Meeting Ticket Management',
+    title: 'Reeler - Meeting Ticket Management',
     category: 'Mobile App',
     summary:
       'Location-aware meeting and ticket coordination app with sender/receiver workflows and navigation.',
@@ -279,7 +279,7 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: 'pace-employee-app',
-    title: 'Pace — Employee Management App',
+    title: 'Pace - Employee Management App',
     category: 'Mobile App',
     summary:
       'Internal workforce mobile suite covering payslips, calendar, attendance, check-in/check-out, and shifts.',
@@ -306,7 +306,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'exp-raylong',
     role: 'React Native Developer',
     organization: 'Raylong Solutions',
-    period: 'Aug 2026 — Nov 2026',
+    period: 'Aug 2026 - Nov 2026',
     location: 'Coimbatore, India',
     employmentType: 'Contract',
     summary:
@@ -324,7 +324,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'exp-cap-junior',
     role: 'Junior Software Engineer',
     organization: 'CAP Digisoft Solutions Pvt. Ltd',
-    period: 'May 2024 — Aug 2026',
+    period: 'May 2024 - Aug 2026',
     location: 'Coimbatore, India',
     employmentType: 'Full-Time',
     summary:
@@ -341,7 +341,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'exp-cap-intern',
     role: 'Front End Intern',
     organization: 'CAP Digisoft Solutions Pvt. Ltd',
-    period: 'Dec 2023 — Apr 2024',
+    period: 'Dec 2023 - Apr 2024',
     location: 'Coimbatore, India',
     employmentType: 'Internship',
     summary:
@@ -361,7 +361,7 @@ export const EDUCATION: EducationItem[] = [
     degree: 'M.Sc., Computer Science',
     institution: 'Bharathiar University',
     location: 'Coimbatore, India',
-    period: 'Jun 2022 — Apr 2024',
+    period: 'Jun 2022 - Apr 2024',
     score: '76%',
     highlights: [
       'Advanced study in algorithms, Python, data analytics, and software systems.',
@@ -374,7 +374,7 @@ export const EDUCATION: EducationItem[] = [
     degree: 'B.Sc., Computer Science',
     institution: 'Government Arts and Science College',
     location: 'Gudalur, India',
-    period: 'Jun 2019 — Apr 2022',
+    period: 'Jun 2019 - Apr 2022',
     score: '71%',
     highlights: [
       'Core foundations in programming, databases, operating systems, and web technologies.',
@@ -383,7 +383,7 @@ export const EDUCATION: EducationItem[] = [
   {
     id: 'edu-12th',
     level: 'Higher Secondary (12th)',
-    degree: 'HSC — Higher Secondary Certificate',
+    degree: 'HSC - Higher Secondary Certificate',
     institution: 'Government Higher Secondary School',
     location: 'Bitherkad',
     score: '60%',
@@ -392,7 +392,7 @@ export const EDUCATION: EducationItem[] = [
   {
     id: 'edu-10th',
     level: 'Secondary (10th)',
-    degree: 'SSLC — Secondary School Leaving Certificate',
+    degree: 'SSLC - Secondary School Leaving Certificate',
     institution: 'Government Higher Secondary School',
     location: 'Bitherkad',
     score: '82%',
