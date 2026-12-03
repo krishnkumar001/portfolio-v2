@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { CheckCircle2, Download, ExternalLink, Mail, Smartphone, X } from 'lucide-react';
 import { PROFILE } from '../data/portfolioData';
 import type { ProjectItem } from '../types/portfolio';
@@ -21,7 +22,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
     };
   }, [onClose]);
 
-  return (
+  return createPortal(
     <div
       className="modal-backdrop"
       role="dialog"
@@ -121,6 +122,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           </a>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
