@@ -97,3 +97,16 @@ export interface CoverLetterData {
   signatureName: string;
   signatureRole: string;
 }
+
+export interface LearningTrackItem {
+  id: 'ai-ml' | 'mobile-ai' | 'prompt-agentic';
+  badge: string;
+  title: string;
+  subtitle: string;
+  status: string;
+  accent: string;
+  summary: string;
+  pillars: string[];
+  buildingNow: string;
+  stack: string[];
+}

@@ -4,6 +4,7 @@ import { About } from './components/About';
 import { CommandPalette } from './components/CommandPalette';
 import { Contact } from './components/Contact';
 import { CoverLetter } from './components/CoverLetter';
+import { CurrentLearning } from './components/CurrentLearning';
 import { Education } from './components/Education';
 import { Experience } from './components/Experience';
 import { Footer } from './components/Footer';
@@ -36,6 +37,7 @@ function PortfolioShell() {
 
       <main>
         <Hero />
+        <CurrentLearning />
         <About />
         <Projects />
         <Experience />

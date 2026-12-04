@@ -90,6 +90,7 @@ export function CommandPalette({ onClose }: CommandPaletteProps) {
         },
       },
       { id: 'nav-home', label: 'Go to Home', group: 'Sections', hint: '#home', run: () => scrollTo('home') },
+      { id: 'nav-learning', label: 'Go to Current Learning & AI Lab', group: 'Sections', hint: '#learning', run: () => scrollTo('learning') },
       { id: 'nav-about', label: 'Go to About & Skills', group: 'Sections', hint: '#about', run: () => scrollTo('about') },
       { id: 'nav-projects', label: 'Go to Projects', group: 'Sections', hint: '#projects', run: () => scrollTo('projects') },
       { id: 'nav-experience', label: 'Go to Work Experience', group: 'Sections', hint: '#experience', run: () => scrollTo('experience') },

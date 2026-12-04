@@ -1,4 +1,5 @@
 export type SectionAnimKind =
+  | 'learning'
   | 'about'
   | 'projects'
   | 'experience'
@@ -12,6 +13,18 @@ interface SectionAnimProps {
 }
 
 export function SectionAnim({ kind, size = 18 }: SectionAnimProps) {
+  if (kind === 'learning') {
+    return (
+      <span className="sec-anim sec-anim--learning" aria-hidden="true">
+        <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+          <circle className="anim-neural-ring" cx="12" cy="12" r="7.5" stroke="currentColor" strokeWidth="1.6" strokeDasharray="3 3" />
+          <circle className="anim-neural-core" cx="12" cy="12" r="3" fill="currentColor" />
+          <circle className="anim-spark" cx="19.5" cy="5.5" r="1.8" fill="#38bdf8" />
+        </svg>
+      </span>
+    );
+  }
+
   if (kind === 'about') {
     return (
       <span className="sec-anim sec-anim--about" aria-hidden="true">

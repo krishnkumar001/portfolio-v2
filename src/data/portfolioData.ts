@@ -3,6 +3,7 @@ import type {
   CoverLetterData,
   EducationItem,
   ExperienceItem,
+  LearningTrackItem,
   ProfileData,
   ProjectItem,
   SkillGroup,
@@ -426,3 +427,63 @@ export const COVER_LETTER: CoverLetterData = {
   signatureName: 'Krishna Kumar S',
   signatureRole: 'React Native Developer',
 };
+
+export const CURRENT_LEARNING: LearningTrackItem[] = [
+  {
+    id: 'ai-ml',
+    badge: 'Track 01 · Foundations',
+    title: 'AI & Machine Learning',
+    subtitle: 'Python ML Pipelines, Embeddings & Data Intelligence',
+    status: 'Active Study',
+    accent: '#818cf8',
+    summary:
+      'Deepening hands-on knowledge in Machine Learning workflows with Python, feature engineering, vector embeddings, and evaluating real-world prediction models.',
+    pillars: [
+      'Supervised & unsupervised ML workflows, model evaluation metrics, and data preprocessing in Python',
+      'Vector embeddings, semantic similarity search, and Retrieval-Augmented Generation (RAG) fundamentals',
+      'Connecting Python data & ML services cleanly with Node.js / PostgreSQL / MongoDB app backends',
+      'Applying data analytics foundations (NPTEL & Python ML training) to production product telemetry',
+    ],
+    buildingNow:
+      'Building Python-backed semantic matching & data-scoring utilities that pair naturally with mobile & backend APIs.',
+    stack: ['Python', 'Machine Learning', 'Embeddings', 'RAG Concepts', 'Data Analytics'],
+  },
+  {
+    id: 'mobile-ai',
+    badge: 'Track 02 · Mobile Architecture',
+    title: 'AI Integration in Mobile Apps',
+    subtitle: 'React Native LLM Streaming, Smart Assistants & Native UX',
+    status: 'Hands-On Building',
+    accent: '#38bdf8',
+    summary:
+      'Bringing intelligent, low-latency AI experiences directly into React Native iOS & Android apps with streaming UI, smart contextual actions, and reliable fallback states.',
+    pillars: [
+      'Streaming LLM responses (SSE / WebSockets) into smooth, 60fps React Native chat & assistant interfaces',
+      'Context-aware mobile workflows combining GPS/location, camera inputs, and structured AI actions',
+      'API orchestration, token-cost awareness, response caching, and graceful offline/retry handling on mobile',
+      'Bridging native iOS (Swift) & Android capabilities with AI-powered booking, search, and support flows',
+    ],
+    buildingNow:
+      'Prototyping streaming AI assistant flows inside React Native with structured JSON UI cards and native device triggers.',
+    stack: ['React Native', 'LLM APIs', 'SSE Streaming', 'WebSockets', 'Swift / Kotlin Bridges'],
+  },
+  {
+    id: 'prompt-agentic',
+    badge: 'Track 03 · Next-Gen Workflows',
+    title: 'Prompt Engineering & Agentic AI',
+    subtitle: 'Tool Calling, Multi-Step Agents & AI-Native Engineering',
+    status: 'Daily Practice',
+    accent: '#34d399',
+    summary:
+      'Designing deterministic system prompts, tool-calling schemas, and multi-step agentic pipelines to automate complex engineering, debugging, and app workflows.',
+    pillars: [
+      'Structured system prompting, few-shot patterns, and strict JSON schema outputs for reliable automation',
+      'Agentic AI patterns: planning, tool calling, context retrieval, self-verification, and safe guardrails',
+      'Multi-agent coding, automated debugging, and architecture review using Claude Agents & Google Antigravity',
+      'Designing prompt evaluation loops to improve consistency, accuracy, and latency across iterations',
+    ],
+    buildingNow:
+      'Crafting reusable agentic prompt workflows and tool-calling blueprints for rapid full-stack mobile feature delivery.',
+    stack: ['Prompt Engineering', 'Agentic AI', 'Tool Calling', 'Claude Agents', 'Google Antigravity'],
+  },
+];
